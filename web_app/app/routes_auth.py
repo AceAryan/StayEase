@@ -2,7 +2,7 @@ from flask import Blueprint, request, jsonify
 import jwt
 import datetime
 from werkzeug.security import check_password_hash
-from web_app.app.utils import get_db_connection, SECRET_KEY, log_audit
+from utils import get_db_connection, SECRET_KEY, log_audit
 
 auth_bp = Blueprint('auth_routes', __name__)
 

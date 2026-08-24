@@ -1,5 +1,5 @@
 from flask import Blueprint, jsonify, request
-from web_app.app.utils import get_db_connection, token_required, log_audit
+from utils import get_db_connection, token_required, log_audit
 import datetime
 
 admin_bp = Blueprint('admin_routes', __name__)

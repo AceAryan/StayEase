@@ -1,6 +1,6 @@
 from flask import Blueprint, request, jsonify
 import mysql.connector
-from web_app.app.utils import get_db_connection, token_required, log_audit
+from utils import get_db_connection, token_required, log_audit
 import datetime
 
 portfolio_bp = Blueprint('portfolio_routes', __name__)

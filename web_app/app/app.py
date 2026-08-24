@@ -1,10 +1,10 @@
 from flask import Flask, jsonify, render_template
 
 # Importing custom blueprints
-from web_app.app.routes_auth import auth_bp
-from web_app.app.routes_portfolio import portfolio_bp
-from web_app.app.routes_admin import admin_bp
-from web_app.app.routes_security import security_bp
+from routes_auth import auth_bp
+from routes_admin import admin_bp
+from routes_portfolio import portfolio_bp
+from routes_security import security_bp
 
 app = Flask(__name__)
 

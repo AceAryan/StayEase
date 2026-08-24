@@ -1,5 +1,5 @@
 from flask import Blueprint, jsonify, request
-from web_app.app.utils import get_db_connection, token_required, log_audit
+from utils import get_db_connection, token_required, log_audit
 
 security_bp = Blueprint('security_bp', __name__)
 
