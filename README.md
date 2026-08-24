@@ -27,7 +27,7 @@ StayEase centralises all hostel operations into a single web application with ro
 - Applied domain constraints (age > 0, valid gender/status enums, checkout > allocation date) and business logic constraints (one active allocation per member, resolved date required on closed complaints)
 - No redundant relationships; surrogate PKs; composite unique constraints across email, contact number, and transaction reference
 
-### Module B – Full-Stack Web Application (Assignment 1 Submission)
+### Module B – Full-Stack Web Application (Assignment 2)
 - Built a **Single Page Application** using Flask as the REST backend and vanilla JS for dynamic DOM manipulation
 - Implemented **JWT-based session management** with programmatic backend route protection
 - Deployed role-based dashboards with conditional UI rendering via hidden/shown sections based on authenticated role
