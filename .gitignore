@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database engine artifacts
+*.tree
+*.log
+data/
+
+# Environment & secrets
+.env
+*.env
+
+# Uploads
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDFs (reports — not for public repo)
+*.pdf
+
+# IDE
+.vscode/
+.idea/
